@@ -107,15 +107,12 @@ footer{background:#04060f}footer .in{padding:40px max(5vw,16px);display:grid;gri
 <ul><li>Set up a crypto wallet and add some funds.</li><li>Copy the contract address from this page, never from a DM or a reply.</li><li>Swap for $CTO.</li></ul><div class="row" id="links"></div></div></div></section>
 <footer><div class="in"><div class="x">$CTO</div><p class="note">$CTO is a memecoin made for fun. It has no intrinsic value and could go to zero, so only spend what you can afford to lose. Nothing here is financial advice. Buying the coin is not a charitable donation. Check the contract address on this page before you trade.</p></div></footer>
 
+<script>document.write('<script src="config.js?v='+Date.now()+'"><\/script>')</script>
 <script>
-/* ============ EDIT THESE WHEN YOU LAUNCH. Leave '' to show "coming soon". ============ */
-const SITE={
-  contract:'',        // token contract address
-  buy:'',             // link to buy, e.g. your launchpad or swap page
-  x:'', telegram:'', chart:'',   // full https:// links
-  charity:'',         // charity name, once they have agreed
-  charityWallet:''    // public donation wallet
-};
+/* Settings live in config.js */
+window.SITE=Object.assign({},window.SITE);
+for(const k in SITE)SITE[k]=String(SITE[k]||'').trim();
+for(const k of['buy','chart','x','telegram'])if(SITE[k]&&!/^https?:\/\//i.test(SITE[k]))SITE[k]='https://'+SITE[k];
 </script>
 <script id="fs" type="x-shader">precision highp float;varying vec2 v;uniform sampler2D a,m,w;uniform vec2 r,o;uniform vec3 I;uniform vec4 W;uniform float t,B,D,M,F;
 float h(vec2 p){p=fract(p*vec2(.1031,.1137));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.x*7.13+p.y*3.7);}
