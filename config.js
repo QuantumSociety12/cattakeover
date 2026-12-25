@@ -9,7 +9,7 @@ window.SITE = {
 
   chart: '',
 
-  x: '',
+  x: 'https://x.com/CatTakeoverPump',
 
   telegram: '',
 
