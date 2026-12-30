@@ -3,7 +3,7 @@
 
 window.SITE = {
 
-  contract: 'coming soon',
+  contract: 'AeZ9ovRb5ATDn8LX9CtrQw6zRP5WQAMK79kbeMmzpump',
 
   buy: '',
 
